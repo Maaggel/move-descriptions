@@ -1,0 +1,20 @@
+return {
+  summary = "START on a move shows what it does - type, power, accuracy, PP and effect.",
+  author  = "Maaggel",
+  tags    = { "ui", "quality-of-life" },
+  differences = {
+    added = {
+      "START on the battle move menu describes the highlighted move.",
+      "START on page 2 of the status screen walks all four moves.",
+      "START on the move-learn screen describes the cursor's move, or the offered move on the CANCEL row.",
+      "START on the Moves Manager mod's MOVES page describes the highlighted slot or replacement candidate.",
+      "START on a TM or HM in the bag describes the move it teaches.",
+    },
+    known = {
+      "With Modern Bag installed, START in the TM/HM pocket describes the machine instead of opening its search hub. Modern Bag's move info button (Y/I) is unaffected.",
+      "The status screen has no move cursor in vanilla, so START there shows all four moves in sequence rather than one.",
+      "Descriptions are generated from move data; an effect id the mod does not recognise shows the stat block with no effect line.",
+    },
+  },
+  compat = { engine = ">=0.0.0-0 <2.0.0", modApi = 2 },
+}

@@ -1,0 +1,10 @@
+{
+  "id": "move_descriptions",
+  "name": "Move Descriptions",
+  "version": "0.5.1",
+  "entry": "main.lua",
+  "api": 2,
+  "category": "UI",
+  "game_version": ">=0.0.0-0 <2.0.0",
+  "github": "Maaggel/move-descriptions"
+}
